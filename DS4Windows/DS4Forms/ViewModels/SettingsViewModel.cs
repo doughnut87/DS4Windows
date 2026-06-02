@@ -493,14 +493,15 @@ namespace DS4WinWPF.DS4Forms.ViewModels
                     }
                 }
             }
-            else if (runAtStartup && runStartTask)
-            {
-                if (canWriteTask)
-                {
-                    StartupMethods.DeleteOldTaskEntry();
-                    StartupMethods.WriteTaskEntry();
-                }
-            }
+            // dont update old entry for now
+            //else if (runAtStartup && runStartTask)
+            //{
+            //    if (canWriteTask)
+            //    {
+            //        StartupMethods.DeleteOldTaskEntry();
+            //        StartupMethods.WriteTaskEntry();
+            //    }
+            //}
 
             if (runAtStartup)
             {
