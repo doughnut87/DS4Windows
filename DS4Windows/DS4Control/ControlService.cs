@@ -1739,7 +1739,7 @@ namespace DS4Windows
             {
                 DualShockPadMeta padDetail = new DualShockPadMeta();
                 GetPadDetailForIdx(tempIdx, ref padDetail);
-                DS4State stateForUdp = TempState[tempIdx];
+                DS4State stateForUdp = TempState[tempIdx].Clone(); // not sure why it gets it overrites the actual output, so save it
 
                 CurrentState[tempIdx].CopyTo(stateForUdp);
                 if (Global.IsUsingUDPServerSmoothing())
